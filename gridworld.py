@@ -26,7 +26,7 @@ class GridWorld:
         self.rows = rows
         self.cols = cols
 
-        # Fixed map (easy to explain in report)
+        # Fixed map
         self.start_state = (0, 0)
         self.goal_state = (5, 5)
 
@@ -40,7 +40,7 @@ class GridWorld:
 
         self.agent_state = self.start_state
 
-        # Rewards (easy to justify in report)
+        # Rewards
         self.reward_goal = 100
         self.reward_trap = -20
         self.reward_invalid = -5
@@ -129,4 +129,5 @@ class GridWorld:
                 else:
                     row_cells.append(".")
             grid_lines.append(" ".join(row_cells))
+
         return "\n".join(grid_lines)
